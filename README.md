@@ -2,4 +2,4 @@
 
 Versão com filme guiado pela rolagem, para aprovação.
 
-Site: https://witterveloso.github.io/essence-clinic-2/
+Site: https://essenceclinicjundiai.com.br/
